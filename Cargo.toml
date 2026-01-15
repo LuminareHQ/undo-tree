@@ -1,0 +1,14 @@
+[workspace]
+members = ["crates/undo-tree", "crates/undo-tree-derive", "crates/show"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["Noah Weber"]
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+syn = { version = "2.0", features = ["full", "extra-traits"] }
+quote = "1.0"
+proc-macro2 = "1.0"

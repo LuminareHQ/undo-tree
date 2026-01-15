@@ -1,0 +1,10 @@
+[package]
+name = "show"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+undo-tree = { path = "../undo-tree" }
+undo-tree-derive = { path = "../undo-tree-derive" }

@@ -1,0 +1,12 @@
+[package]
+name = "undo-tree"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+license.workspace = true
+
+[dependencies]
+undo-tree-derive = { path = "../undo-tree-derive", version = "0.1.0" }
+
+[features]
+default = []
